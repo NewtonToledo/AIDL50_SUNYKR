@@ -1,0 +1,35 @@
+<launch>
+
+    <!-- execute GL310 for point-cloud publish -->
+    <node pkg="gl_ros_driver_udp" type="gl_ros_driver_udp_node" name="gl_ros_driver_udp_node" output="screen">
+        <param name="gl_ip" type="string" value="10.110.1.2"/>
+        <param name="gl_port" type="int" value="2000"/>
+        <param name="pc_port" type="int" value="3000"/>
+        <param name="frame_id" type="string" value="laser"/>
+        <param name="pub_topicname_lidar" type="string" value="scan"/>
+        <param name="angle_offset" type="double" value="-90"/>
+    </node>
+
+    <node pkg="obj_tracking" type="obj_tracking_node" name="obj_tracking_node" output="screen">
+        
+        <param name="min_point_num" type="int" value="5"/>
+        <param name="dist_thr" type="double" value="0.3"/>
+        <param name="max_mean_point" type="int" value="5"/>
+        <param name="max_traj_point" type="int" value="10"/>
+
+        <param name="desired_distance" type="double" value="0.5"/>
+        <param name="gain_linear" type="double" value="0.8"/>
+        <param name="gain_angular" type="double" value="1.0"/>
+
+        <param name="frame_id" type="string" value="laser"/>
+        <param name="sub_topicname_lidar" type="string" value="scan"/>
+        <param name="pub_topicname_marker" type="string" value="marker_array"/>
+        <param name="pub_topicname_cmdvel" type="string" value="cmd_vel"/>
+        <param name="targetonoff_pub_topicname" type="string" value="targetonoff"/>
+        <param name="linear_spd_thresh" type="double" value="0.3"/>
+        <param name="angular_spd_thresh" type="double" value="0.3"/>
+
+    </node>
+
+</launch>
+

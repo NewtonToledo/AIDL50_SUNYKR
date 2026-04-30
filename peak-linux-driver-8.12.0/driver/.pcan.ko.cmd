@@ -1,0 +1,1 @@
+cmd_/home/aidl/catkin_ws/src/peak-linux-driver-8.12.0/driver/pcan.ko := ld -EL -r  -T ./scripts/module-common.lds -T ./arch/arm64/kernel/module.lds --build-id  -o /home/aidl/catkin_ws/src/peak-linux-driver-8.12.0/driver/pcan.ko /home/aidl/catkin_ws/src/peak-linux-driver-8.12.0/driver/pcan.o /home/aidl/catkin_ws/src/peak-linux-driver-8.12.0/driver/pcan.mod.o ;  true

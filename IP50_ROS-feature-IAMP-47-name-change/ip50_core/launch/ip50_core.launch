@@ -1,0 +1,11 @@
+<launch>
+	<!-- SocketCAN -->
+	<include file="$(find ip50_motor_driver)/launch/socketcan_bridge.launch"/>
+	<node name="ip50_motor_driver" pkg="ip50_motor_driver" type="ip50_motor_driver" />
+
+	<!-- Robot Driver -->
+	<include file="$(find ip50_core)/launch/ip50_driver.launch">
+		<arg name="broadcast_tf" value="false"/>
+	</include>
+
+</launch>

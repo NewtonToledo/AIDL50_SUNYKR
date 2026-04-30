@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>obj_tracking</name>
+  <version>0.0.1</version>
+  <description>The obj_tracking package</description>
+
+  <maintainer email="msd2@soslab.co">SOSLAB Co., Ltd.</maintainer>
+
+  <license>BSD</license>
+
+  <url type="website">http://soslab.co</url>
+
+  <buildtool_depend>catkin</buildtool_depend>
+  <depend>roscpp</depend>
+  <depend>sensor_msgs</depend>
+  <depend>visualization_msgs</depend>
+  <depend>geometry_msgs</depend>
+  
+</package>
